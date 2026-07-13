@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-mcm-blue: #00205B;
+  --color-mcm-blue-light: #0a3177;
+  --color-mcm-blue-dark: #001237;
+  --color-mcm-blue-hover: #002a77;
+  --color-mcm-blue-bg: #f0f4fa;
+  
+  --color-mcm-gold: #b89753;
+  --color-mcm-gold-light: #d2bb87;
+  --color-mcm-gold-dark: #8c7137;
+  --color-mcm-gold-bg: #f9f6ef;
+}

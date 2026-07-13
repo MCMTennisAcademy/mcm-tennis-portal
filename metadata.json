@@ -1,0 +1,6 @@
+{
+  "name": "MCM Tennis Academy Portal",
+  "description": "Internal management and scheduling portal for MCM Tennis Academy. Coaches can view schedules, log hours, and submit student progress reports. Managers can track revenues and student term session histories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
